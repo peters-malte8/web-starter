@@ -1,0 +1,6 @@
+# local ignores - peters-malte8
+node_modules/
+dist/
+.DS_Store
+coverage/
+.pytest_cache/
